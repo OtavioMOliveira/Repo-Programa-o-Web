@@ -3,7 +3,7 @@
 **Professor:** Prof. Me. Deivison S. Takatu
 **Contato:** [deivison.takatu@fatec.sp.gov.br](mailto:deivison.takatu@fatec.sp.gov.br)
 
-![gatodigitando](https://tenor.com/pt-BR/view/cat-meme-laptop-typing-gif-9655667016529935339)
+![gatodigitando](https://media.tenor.com/hf_R_l24--sAAAAi/cat-meme-laptop.gif)
 
 ---
 
